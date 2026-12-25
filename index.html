@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="PT. Rosalie Nusantara Supply: pengadaan bahan baku alam untuk industri kosmetik.">
+<title>PT. Rosalie Nusantara Supply | Raw Material Partner</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <a href="#home"><img class="logo" src="rosalie.jpg" alt="Rosalie Nusantara Supply"></a>
+  <button id="menu" aria-expanded="false" aria-controls="nav">Menu</button>
+  <nav id="nav"><a href="#home">Home</a><a href="#about">Tentang kami</a><a href="#produk">Katalog</a><a href="#pesan">Cara memesan</a><a href="#kontak">Kontak</a></nav>
+</header>
+<main>
+<section class="hero dark" id="home">
+  <div>
+    <h1>Bahan baku alam dari Nusantara untuk produk Anda</h1>
+    <p>PT. Rosalie Nusantara Supply membantu pengadaan raw material kosmetik, termasuk bahan khusus yang sulit ditemukan di pasaran.</p>
+    <a class="btn" href="#produk">Lihat katalog</a> <a class="btn line" href="#kontak">Hubungi kami</a>
+  </div>
+  <div class="jars" id="jars"></div>
+</section>
+<section id="about">
+  <h2>Lebih dari pemasok, kami mitra pengadaan Anda</h2>
+  <p>Kami bergerak di bidang perdagangan dan pengadaan bahan baku untuk industri kosmetik, dengan jaringan sourcing yang menyesuaikan kebutuhan dan spesifikasi pelanggan.</p>
+  <div class="cols">
+    <div><h3>Pengadaan terarah</h3><p>Pencarian bahan sesuai spesifikasi Anda.</p></div>
+    <div><h3>Jaringan sourcing</h3><p>Material khusus melalui mitra dan pemasok.</p></div>
+    <div><h3>Kemitraan bisnis</h3><p>Komunikasi dan kerja sama yang profesional.</p></div>
+  </div>
+</section>
+<section id="produk" class="tint">
+  <h2>Katalog bahan baku alam</h2>
+  <input id="cari" type="search" placeholder="Cari nama, nama Latin, atau manfaat" aria-label="Cari bahan">
+  <div id="filter" class="tabs">
+    <button data-f="all" class="on">Semua</button><button data-f="h">Bersertifikat halal</button><button data-f="n">Belum bersertifikat halal</button>
+  </div>
+  <p id="jumlah" aria-live="polite"></p>
+  <div id="grid"></div>
+  <button id="lagi" class="btn">Tampilkan lebih banyak</button>
+  <p class="note">Keterangan manfaat bersumber dari katalog bahan dan bukan klaim pengobatan produk jadi.</p>
+</section>
+<section id="pesan">
+  <h2>Cara memesan</h2>
+  <ol><li>Tekan “Tambah” pada bahan yang Anda butuhkan.</li><li>Buka daftar pesanan di bawah layar.</li><li>Kirim daftar lewat WhatsApp atau email, lalu tim kami mengonfirmasi stok, harga, dan jumlah.</li></ol>
+</section>
+<section id="kontak" class="dark">
+  <h2>Kontak pemesanan</h2>
+  <p>PT. Rosalie Nusantara Supply</p>
+  <a class="btn" href="https://wa.me/6285894449492" target="_blank" rel="noopener">WhatsApp 0858-9444-9492</a>
+  <a class="btn line" href="mailto:satriaguswineka@gmail.com">satriaguswineka@gmail.com</a>
+  <a class="btn line" href="https://www.instagram.com/rosalienusantara_supply/" target="_blank" rel="noopener">Instagram @rosalienusantara_supply</a>
+  <small>© <span id="year"></span> PT. Rosalie Nusantara Supply</small>
+</section>
+</main>
+<button id="bar" class="btn" hidden></button>
+<dialog id="detail"></dialog>
+<dialog id="order">
+  <h3>Daftar pesanan</h3>
+  <ul id="list"></ul>
+  <input id="nama" placeholder="Nama / perusahaan Anda" aria-label="Nama atau perusahaan">
+  <a class="btn" id="wa" target="_blank" rel="noopener">Kirim via WhatsApp</a>
+  <a class="btn line" id="mail">Kirim via email</a>
+  <button class="close">Tutup</button>
+</dialog>
+<script src="produk.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
